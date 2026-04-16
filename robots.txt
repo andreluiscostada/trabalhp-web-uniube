@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+Disallow: /secreto/
+Sitemap: https://andreluiscostada.github.io/trabalhp-web-uniube/sitemap.xml
